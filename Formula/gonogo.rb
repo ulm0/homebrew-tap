@@ -6,8 +6,8 @@
 class Gonogo < Formula
   desc "Self-hosted mission control for AI coding agents"
   homepage "https://gonogo.ulm0.com/"
-  url "https://github.com/ulm0/gonogo/releases/download/v0.33.0/ulm0-gonogo-0.33.0.tgz"
-  sha256 "57b1cc7eb19bc49584e69edacfaa575288adbac20cc8de01c1128702ed7c1af8"
+  url "https://github.com/ulm0/gonogo/releases/download/v0.34.0/ulm0-gonogo-0.34.0.tgz"
+  sha256 "46796c5df13cd3756b47ac0b740c1b1bbafa65ed8f70d88652bcd145b4f47936"
   license "MIT"
 
   # package.json needs node >= 24; Homebrew's `node` is that or newer. If a future node major breaks gonogo, pin
